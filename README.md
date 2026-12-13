@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# North Pole Courtroom — Santa's Workshop Gift Finder
 
-## Getting Started
+An **Ace Attorney-style AI Christmas Courtroom** built for the **AI Sprouts Winter Hackathon**. Enter any recipient's interests and budget, and watch three distinct elves debate live with dramatic courtroom stamps, browser TTS voices, a real-time Chaos-O-Meter, and Santa's candy-cane gavel verdict!
 
-First, run the development server:
+## Features
+- **3 Arguing Elves:**
+  - **Barnaby (Practical Elf):** Utility, durability, and budget discipline.
+  - **Pip (Sentimental Elf):** Heartfelt keepsakes and personal meaning.
+  - **Jinx (Chaotic Elf):** Hilarious, unexpected holiday surprises.
+- **Ace Attorney Live Debate:** Turn-by-turn courtroom arguments with animated `OBJECTION!`, `BORING!`, `CHAOS!`, `OVERPRICED!`, and `ORDER!` stamps.
+- **Judge Interjections & Re-Trials:** Click **"Ask Elves Again"**, **"Too Expensive!"**, **"Tell Elves to Chill"**, **"More Chaos!"**, or send custom courtroom orders mid-case.
+- **Free Voice Mode & Web Audio SFX:** Zero-cost browser speech synthesis with unique pitch/speed per elf and synthesized gavel/stamp SFX.
+- **Santa's Final Verdict & Nice List Vault:** Includes winning pick, price check, AI rhyming gift-tag poem, shopping links, and persistent `localStorage` Nice List for multiple recipients.
+- **Zero-Failure AI Engine:** Supports free-tier **Groq** (`llama-3.3-70b-versatile`) and **Google Gemini** (`gemini-2.5-flash`) with Zod schema validation + automatic Workshop Simulation fallback.
 
+## Tech Stack
+- **Framework:** Next.js 16 (App Router), React 19, TypeScript
+- **Styling & Motion:** Tailwind CSS v4, Motion (`motion/react`), Lucide Icons, `canvas-confetti`
+- **AI & Validation:** `@google/genai`, `groq-sdk`, `zod`
+- **Audio & Storage:** Web Audio API, Web Speech API (`speechSynthesis`), `localStorage`
+
+## Run Locally
 ```bash
+npm install
+cp .env.example .env.local # Optional: add GROQ_API_KEY or GEMINI_API_KEY
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open `http://localhost:3000`.
